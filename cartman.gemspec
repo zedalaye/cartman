@@ -18,7 +18,8 @@ Gem::Specification.new do |gem|
   gem.executables   = gem.files.grep(%r{^bin/}).map{ |f| File.basename(f) }
   gem.require_paths = ["lib"]
 
-  gem.add_dependency("redis", "~> 5.0")
+  gem.add_dependency("bigdecimal") # bundled gem since Ruby 3.4
+  gem.add_dependency("redis", ">= 5", "< 7")
 
   gem.add_development_dependency("rspec", "~> 3.0")
 end
